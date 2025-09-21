@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resolver Sistema de Ecuaciones</title>
+    <link rel="stylesheet" href="Styles.css"> <!-- Vincula el archivo CSS -->
+</head>
+
+<body>
+    <!-- Video de fondo -->
+    <video id="fondo-video" autoplay muted loop>
+        <source src="ondas.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+    </video>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <div class="logo-container">
+            <img src="Logito.png" alt="Logo" class="logo">
+        </div>
+        <h1>Resolver Sistema de Ecuaciones</h1>
+
+        <!-- Formulario de ingreso de ecuaciones -->
+        <form id="sistema-form">
+            <div class="form-group">
+                <label for="eq1">Ecuación 1 (Ejemplo: 2x + 3y - 1z = 5):</label>
+                <input type="text" id="eq1" placeholder="Ingresa la ecuación 1" required>
+            </div>
+            <div class="form-group">
+                <label for="eq2">Ecuación 2 (Ejemplo: 1x - 1y + 2z = 4):</label>
+                <input type="text" id="eq2" placeholder="Ingresa la ecuación 2" required>
+            </div>
+            <div class="form-group">
+                <label for="eq3">Ecuación 3 (Ejemplo: 3x + 1y - 4z = 3):</label>
+                <input type="text" id="eq3" placeholder="Ingresa la ecuación 3" required>
+            </div>
+            <button type="button" onclick="resolverSistema()">Resolver</button>
+        </form>
+
+        <!-- Sección para mostrar resultados -->
+        <div class="result" id="resultado"></div>
+    </div>
+
+    <script src="Script.js"></script> <!-- Vincula el archivo JavaScript -->
+</body>
+</html>
+
+

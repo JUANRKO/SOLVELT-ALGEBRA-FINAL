@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resta de Matrices</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <video id="fondo-video" autoplay loop muted>
+    <source src="cuadros.mp4" type="video/mp4">
+    Tu navegador no soporta videos.
+  </video>
+
+  <!-- Pantalla para seleccionar dimensiones -->
+  <div id="matrixSelectionScreen" class="container">
+    <h1>Resta de Matrices</h1>
+    <div class="form-group">
+      <label for="rows">Número de filas:</label>
+      <input type="number" id="rows" min="1" placeholder="Ingresa el número de filas">
+    </div>
+    <div class="form-group">
+      <label for="cols">Número de columnas:</label>
+      <input type="number" id="cols" min="1" placeholder="Ingresa el número de columnas">
+    </div>
+    <button id="generateMatrices" class="btn">Continuar</button>
+  </div>
+
+  <!-- Pantalla para ingresar valores de las matrices -->
+  <div id="matrixInputScreen" class="container hidden">
+    <h1>Resta de Matrices</h1>
+    <div id="matrixAContainer">
+      <h3>Matriz A</h3>
+    </div>
+    <div id="matrixBContainer">
+      <h3>Matriz B</h3>
+    </div>
+    <button id="subtractMatrices" class="btn">Restar Matrices</button>
+    <button id="backToSize" class="btn backButton">Volver a Selección</button>
+    <div id="resultContainer">
+      <h3>Resultado</h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <video autoplay muted loop id="fondo-video">
+    <source src="visual.mp4" type="video/mp4">
+    Tu navegador no soporta el formato de video.
+  </video>
+  
+  <div class="container">
+    <div class="logo-container">
+      <img src="Logito.png" alt="Logo" class="logo">
+    </div>
+    <form id="form-login" class="form">
+      <h2>Iniciar Sesión</h2>
+      <div class="form-group">
+        <label for="login-email">Correo Electrónico</label>
+        <input type="email" id="login-email" placeholder="Ingresa tu correo" required>
+      </div>
+      <div class="form-group">
+        <label for="login-password">Contraseña</label>
+        <input type="password" id="login-password" placeholder="Ingresa tu contraseña" required>
+      </div>
+      <button type="submit" class="btn">Iniciar Sesión</button>
+      <p>¿No tienes una cuenta? <a href="Registro.html">Regístrate aquí</a></p>
+      <div id="mensaje-login"></div>
+    </form>
+  </div>
+  <script src="Script.js"></script>
+</body>
+</html>
+
+
+

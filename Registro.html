@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regístrate</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <video autoplay muted loop id="fondo-video">
+    <source src="visual.mp4" type="video/mp4">
+    Tu navegador no soporta el formato de video.
+  </video>
+  <div class="container">
+    <div class="logo-container">
+      <img src="Logito.png" alt="Logo" class="logo">
+    </div>
+    <form id="registroForm" class="form">
+      <h2>Regístrate</h2>
+      <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Ingresa tu nombre" required>
+      </div>
+      <div class="form-group">
+        <label for="apellido">Apellido</label>
+        <input type="text" id="apellido" placeholder="Ingresa tu apellido" required>
+      </div>
+      <div class="form-group">
+        <label for="correo">Correo Electrónico</label>
+        <input type="email" id="correo" placeholder="Ingresa tu correo" required>
+      </div>
+      <div class="form-group">
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" placeholder="Crea una contraseña" required>
+      </div>
+      <div class="form-group">
+        <label for="confirmarContrasena">Repite tu contraseña</label>
+        <input type="password" id="confirmarContrasena" placeholder="Repite tu contraseña" required>
+      </div>
+      <button type="submit" class="btn">Registrar</button>
+      <p>¿Ya tienes cuenta? <a href="Inicio.html">Inicia sesión aquí</a></p>
+      <div id="mensaje"></div>
+    </form>
+  </div>
+  <script src="Script.js"></script>
+</body>
+</html>
+
+

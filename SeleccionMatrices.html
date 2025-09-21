@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selección de Matrices</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <!-- Video de fondo -->
+    <video id="fondo-video" autoplay muted loop>
+        <source src="cuadros.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+    </video>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <div class="logo-container">
+            <img src="Logito.png" alt="Logo" class="logo">
+          </div>
+        <h1>Selecciona un ejercicio de Matrices</h1>
+
+        <form>
+            <button type="button" onclick="selectExercise(1)">Suma de Matrices</button>
+            <button type="button" onclick="selectExercise(2)">Resta de Matrices</button>
+            <button type="button" onclick="selectExercise(3)">Multiplicación de Matrices</button>
+        </form>
+
+        <!-- Botón de salida -->
+        <button id="salir-btn" onclick="window.location.href='Seleccion.html'">Salir al Menú de Ejercicios</button>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
